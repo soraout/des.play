@@ -1,0 +1,1938 @@
+{
+  "app": "Design Playground",
+  "version": "1.0",
+  "language": "ru",
+  "description": "Стартовая библиотека параметров для генерации дизайнерских упражнений. Значения из разных категорий комбинируются в Random и Constructor.",
+  "directions": [
+    {
+      "id": "graphic_design",
+      "name": "Графический дизайн"
+    },
+    {
+      "id": "branding_identity",
+      "name": "Брендинг и айдентика"
+    },
+    {
+      "id": "logos",
+      "name": "Логотипы"
+    },
+    {
+      "id": "editorial",
+      "name": "Журнальный дизайн"
+    },
+    {
+      "id": "posters",
+      "name": "Постеры и афиши"
+    },
+    {
+      "id": "advertising",
+      "name": "Рекламный дизайн"
+    },
+    {
+      "id": "ui_ux_web",
+      "name": "UI/UX и веб-дизайн"
+    },
+    {
+      "id": "art_direction",
+      "name": "Арт-дирекшн"
+    },
+    {
+      "id": "experimental_design",
+      "name": "Экспериментальный дизайн"
+    }
+  ],
+  "generation_rules": {
+    "random_mode": {
+      "parameter_count": [
+        2,
+        3
+      ],
+      "choose_distinct_categories": true,
+      "choose_one_value_per_category": true,
+      "respect_enabled_categories": true,
+      "avoid_exact_repeated_combinations": true
+    },
+    "constructor_mode": {
+      "parameter_count": [
+        2,
+        3
+      ],
+      "use_only_user_selected_values": true,
+      "do_not_add_unselected_parameters": true
+    },
+    "excluded_categories": [
+      "Эмоция",
+      "Материал",
+      "Техника исполнения"
+    ]
+  },
+  "categories": [
+    {
+      "id": "object",
+      "name": "Объект проектирования",
+      "enabled": true,
+      "allow_custom_values": true,
+      "values": [
+        {
+          "id": "object_001",
+          "label": "Независимый музыкальный лейбл",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "object_002",
+          "label": "Кофейня третьей волны",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "object_003",
+          "label": "Фестиваль электронной музыки",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "object_004",
+          "label": "Книжное издательство",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "object_005",
+          "label": "Молодой fashion-бренд",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "object_006",
+          "label": "Сервис доставки еды",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "object_007",
+          "label": "Городской культурный центр",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "object_008",
+          "label": "Кинопрокатная компания",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "object_009",
+          "label": "Бренд безалкогольных напитков",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "object_010",
+          "label": "Магазин виниловых пластинок",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "object_011",
+          "label": "Галерея современного искусства",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "object_012",
+          "label": "Архитектурное бюро",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "object_013",
+          "label": "Образовательная платформа",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "object_014",
+          "label": "Подкаст о городской культуре",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "object_015",
+          "label": "Маркетплейс локальных брендов",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "object_016",
+          "label": "Сеть общественных пространств",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "object_017",
+          "label": "Технологический стартап",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "object_018",
+          "label": "Благотворительный фонд",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "object_019",
+          "label": "Спортивный клуб",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "object_020",
+          "label": "Фестиваль короткометражного кино",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "object_021",
+          "label": "Ресторан авторской кухни",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "object_022",
+          "label": "Косметический бренд",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "object_023",
+          "label": "Магазин предметного дизайна",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "object_024",
+          "label": "Сервис аренды жилья",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "object_025",
+          "label": "Медиа о современной музыке",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "object_026",
+          "label": "Театральная постановка",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "object_027",
+          "label": "Выставка фотографии",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "object_028",
+          "label": "Коллекция одежды",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "object_029",
+          "label": "Настольная игра",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "object_030",
+          "label": "Городской маркет",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "object_031",
+          "label": "Приложение для изучения языков",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "object_032",
+          "label": "Коворкинг",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "object_033",
+          "label": "Бренд функциональных продуктов",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "object_034",
+          "label": "Серия музыкальных релизов",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "object_035",
+          "label": "Фестиваль уличной культуры",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "object_036",
+          "label": "Локальная пекарня",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "object_037",
+          "label": "Сервис персональных финансов",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "object_038",
+          "label": "Музей цифрового искусства",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "object_039",
+          "label": "Премиальный отель",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "object_040",
+          "label": "Служба доставки цветов",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "object_041",
+          "label": "Клуб настольных игр",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "object_042",
+          "label": "Бренд товаров для дома",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "object_043",
+          "label": "Онлайн-журнал",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "object_044",
+          "label": "Фестиваль независимого кино",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "object_045",
+          "label": "Сеть книжных магазинов",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "object_046",
+          "label": "Сервис покупки билетов",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "object_047",
+          "label": "Культурная инициатива района",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "object_048",
+          "label": "Коллекция арт-объектов",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "object_049",
+          "label": "Школа дизайна",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "object_050",
+          "label": "Бренд аксессуаров",
+          "enabled": true,
+          "custom": false
+        }
+      ]
+    },
+    {
+      "id": "style",
+      "name": "Визуальный стиль",
+      "enabled": true,
+      "allow_custom_values": true,
+      "values": [
+        {
+          "id": "style_001",
+          "label": "Швейцарский интернациональный стиль",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "style_002",
+          "label": "Брутализм",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "style_003",
+          "label": "Необрутализм",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "style_004",
+          "label": "Баухаус",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "style_005",
+          "label": "Деконструктивизм",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "style_006",
+          "label": "Минимализм",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "style_007",
+          "label": "Максимализм",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "style_008",
+          "label": "Постмодернизм",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "style_009",
+          "label": "Панк-графика",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "style_010",
+          "label": "Новая волна (New Wave)",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "style_011",
+          "label": "Японский минимализм",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "style_012",
+          "label": "Мемфис",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "style_013",
+          "label": "Ар-деко",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "style_014",
+          "label": "Конструктивизм",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "style_015",
+          "label": "Футуризм",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "style_016",
+          "label": "Ретрофутуризм",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "style_017",
+          "label": "Киберпанк",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "style_018",
+          "label": "Y2K",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "style_019",
+          "label": "Гранж",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "style_020",
+          "label": "Психоделическая графика",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "style_021",
+          "label": "Корпоративный модернизм 1970-х",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "style_022",
+          "label": "Советская полиграфическая эстетика",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "style_023",
+          "label": "Ранний веб-дизайн",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "style_024",
+          "label": "Digital brutalism",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "style_025",
+          "label": "Luxury editorial",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "style_026",
+          "label": "High fashion editorial",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "style_027",
+          "label": "Наивная графика",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "style_028",
+          "label": "Поп-арт",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "style_029",
+          "label": "Оп-арт",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "style_030",
+          "label": "Нео-готика",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "style_031",
+          "label": "Техно-утилитаризм",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "style_032",
+          "label": "Академическая типографика",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "style_033",
+          "label": "Авангардная типографика",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "style_034",
+          "label": "Информационный дизайн",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "style_035",
+          "label": "Архивная эстетика",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "style_036",
+          "label": "Сюрреализм",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "style_037",
+          "label": "Органическая геометрия",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "style_038",
+          "label": "Пиксельная эстетика",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "style_039",
+          "label": "Пост-интернет эстетика",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "style_040",
+          "label": "Антидизайн",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "style_041",
+          "label": "Монохромная редакционная графика",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "style_042",
+          "label": "Современный народный орнамент",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "style_043",
+          "label": "Институциональная графика",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "style_044",
+          "label": "Спортивная графика 1990-х",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "style_045",
+          "label": "Космическая эстетика 1960-х",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "style_046",
+          "label": "Экспрессивная типографика",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "style_047",
+          "label": "Геометрическая абстракция",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "style_048",
+          "label": "Глитч-эстетика",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "style_049",
+          "label": "Сдержанный премиум",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "style_050",
+          "label": "Уличная типографика",
+          "enabled": true,
+          "custom": false
+        }
+      ]
+    },
+    {
+      "id": "palette",
+      "name": "Цветовая палитра",
+      "enabled": true,
+      "allow_custom_values": true,
+      "values": [
+        {
+          "id": "palette_001",
+          "label": "Чёрный, белый и один сигнальный красный",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "palette_002",
+          "label": "Только оттенки синего",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "palette_003",
+          "label": "Тёплые землистые оттенки",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "palette_004",
+          "label": "Холодная пастельная палитра",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "palette_005",
+          "label": "Кислотные неоновые цвета",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "palette_006",
+          "label": "Монохромная палитра",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "palette_007",
+          "label": "Чёрный и металлический серебристый",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "palette_008",
+          "label": "Молочный, графитовый и кобальтовый",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "palette_009",
+          "label": "Красный и розовый",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "palette_010",
+          "label": "Оранжевый и глубокий фиолетовый",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "palette_011",
+          "label": "Лаймовый и тёмно-синий",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "palette_012",
+          "label": "Песочный и ярко-синий",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "palette_013",
+          "label": "Пастельный жёлтый и серый",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "palette_014",
+          "label": "Бордовый и кремовый",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "palette_015",
+          "label": "Бирюзовый и коралловый",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "palette_016",
+          "label": "Только два контрастных цвета",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "palette_017",
+          "label": "Оттенки одного зелёного",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "palette_018",
+          "label": "Пыльно-розовый и шоколадный",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "palette_019",
+          "label": "Лавандовый и лимонный",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "palette_020",
+          "label": "Тёмный фон и светлая типографика",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "palette_021",
+          "label": "Светлый фон и один тёмный цвет",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "palette_022",
+          "label": "Цвета городской навигации",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "palette_023",
+          "label": "Палитра из цветов дорожных знаков",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "palette_024",
+          "label": "Выцветшие архивные оттенки",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "palette_025",
+          "label": "Чистые основные цвета",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "palette_026",
+          "label": "Градиент от холодного к тёплому",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "palette_027",
+          "label": "Чёрный, серебро и электрический синий",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "palette_028",
+          "label": "Терракотовый и небесно-голубой",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "palette_029",
+          "label": "Кремовый, оливковый и чёрный",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "palette_030",
+          "label": "Флуоресцентный зелёный на белом",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "palette_031",
+          "label": "Глубокий синий и оранжевый",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "palette_032",
+          "label": "Красный, белый и синий без градиентов",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "palette_033",
+          "label": "Сиреневый и кислотно-жёлтый",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "palette_034",
+          "label": "Насыщенная палитра из пяти цветов",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "palette_035",
+          "label": "Почти бесцветная палитра с одним акцентом",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "palette_036",
+          "label": "Сочетание пастельных и неоновых оттенков",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "palette_037",
+          "label": "Графитовый, серый и холодный голубой",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "palette_038",
+          "label": "Шоколадный и ярко-розовый",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "palette_039",
+          "label": "Золотистый и тёмно-зелёный",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "palette_040",
+          "label": "Палитра, построенная на комплементарных цветах",
+          "enabled": true,
+          "custom": false
+        }
+      ]
+    },
+    {
+      "id": "context",
+      "name": "Контекст и сфера применения",
+      "enabled": true,
+      "allow_custom_values": true,
+      "values": [
+        {
+          "id": "context_001",
+          "label": "Культура независимой музыки",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "context_002",
+          "label": "Молодёжная городская среда",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "context_003",
+          "label": "Премиальный потребительский рынок",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "context_004",
+          "label": "Локальное сообщество",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "context_005",
+          "label": "Ночная городская жизнь",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "context_006",
+          "label": "Образование и саморазвитие",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "context_007",
+          "label": "Экологические инициативы",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "context_008",
+          "label": "Технологии и цифровые сервисы",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "context_009",
+          "label": "Современное искусство",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "context_010",
+          "label": "Мода и индустрия стиля",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "context_011",
+          "label": "Спорт и активный образ жизни",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "context_012",
+          "label": "Гастрономия",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "context_013",
+          "label": "Туризм и путешествия",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "context_014",
+          "label": "Книжная культура",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "context_015",
+          "label": "Кино и сериалы",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "context_016",
+          "label": "Архитектура и городская среда",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "context_017",
+          "label": "Финансовые сервисы",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "context_018",
+          "label": "Здоровый образ жизни",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "context_019",
+          "label": "Развлечения и досуг",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "context_020",
+          "label": "Социальные проекты",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "context_021",
+          "label": "Профессиональные сообщества",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "context_022",
+          "label": "Детская культура",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "context_023",
+          "label": "Научная коммуникация",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "context_024",
+          "label": "Историческое наследие",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "context_025",
+          "label": "Экспериментальная музыка",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "context_026",
+          "label": "Независимое предпринимательство",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "context_027",
+          "label": "Устойчивое потребление",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "context_028",
+          "label": "Цифровая идентичность",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "context_029",
+          "label": "Культура коллекционирования",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "context_030",
+          "label": "Событийный маркетинг",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "context_031",
+          "label": "Локальный туризм",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "context_032",
+          "label": "Креативные индустрии",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "context_033",
+          "label": "Киберспорт и гейминг",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "context_034",
+          "label": "Дом и повседневность",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "context_035",
+          "label": "Искусство фотографии",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "context_036",
+          "label": "Театр и перформанс",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "context_037",
+          "label": "Городские фестивали",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "context_038",
+          "label": "Публичные учреждения",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "context_039",
+          "label": "Премиальный сервис",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "context_040",
+          "label": "Массовый рынок",
+          "enabled": true,
+          "custom": false
+        }
+      ]
+    },
+    {
+      "id": "audience",
+      "name": "Целевая аудитория",
+      "enabled": true,
+      "allow_custom_values": true,
+      "values": [
+        {
+          "id": "audience_001",
+          "label": "Подростки 14–18 лет",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "audience_002",
+          "label": "Студенты 18–24 лет",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "audience_003",
+          "label": "Молодые специалисты 22–30 лет",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "audience_004",
+          "label": "Креативные профессионалы 25–40 лет",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "audience_005",
+          "label": "Предприниматели малого бизнеса",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "audience_006",
+          "label": "Семьи с детьми",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "audience_007",
+          "label": "Коллекционеры и ценители искусства",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "audience_008",
+          "label": "Покупатели премиального сегмента",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "audience_009",
+          "label": "Любители независимой музыки",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "audience_010",
+          "label": "Аудитория электронной сцены",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "audience_011",
+          "label": "Люди, интересующиеся модой",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "audience_012",
+          "label": "Путешественники-одиночки",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "audience_013",
+          "label": "Городские жители 30–45 лет",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "audience_014",
+          "label": "Начинающие дизайнеры",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "audience_015",
+          "label": "Опытные специалисты индустрии",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "audience_016",
+          "label": "Локальные жители одного района",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "audience_017",
+          "label": "Международная аудитория",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "audience_018",
+          "label": "Люди старше 55 лет",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "audience_019",
+          "label": "Школьники 10–14 лет",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "audience_020",
+          "label": "Покупатели первого жилья",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "audience_021",
+          "label": "Поклонники научной фантастики",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "audience_022",
+          "label": "Любители винтажной культуры",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "audience_023",
+          "label": "Посетители музеев и галерей",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "audience_024",
+          "label": "Пользователи цифровых сервисов",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "audience_025",
+          "label": "Молодые родители",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "audience_026",
+          "label": "Специалисты IT-индустрии",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "audience_027",
+          "label": "Аудитория спортивных мероприятий",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "audience_028",
+          "label": "Люди с ограниченным временем",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "audience_029",
+          "label": "Осознанные потребители",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "audience_030",
+          "label": "Поклонники массовой поп-культуры",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "audience_031",
+          "label": "Независимые авторы и музыканты",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "audience_032",
+          "label": "Профессиональные заказчики B2B",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "audience_033",
+          "label": "Туристы, впервые приехавшие в город",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "audience_034",
+          "label": "Люди, изучающие иностранные языки",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "audience_035",
+          "label": "Покупатели локальных продуктов",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "audience_036",
+          "label": "Аудитория 40–60 лет",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "audience_037",
+          "label": "Игроки и поклонники видеоигр",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "audience_038",
+          "label": "Студенты творческих вузов",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "audience_039",
+          "label": "Покупатели товаров для дома",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "audience_040",
+          "label": "Широкая семейная аудитория",
+          "enabled": true,
+          "custom": false
+        }
+      ]
+    },
+    {
+      "id": "format",
+      "name": "Формат и носитель",
+      "enabled": true,
+      "allow_custom_values": true,
+      "values": [
+        {
+          "id": "format_001",
+          "label": "Основной логотип и его адаптации",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "format_002",
+          "label": "Комплексная визуальная айдентика",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "format_003",
+          "label": "Постер формата A2",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "format_004",
+          "label": "Серия из трёх афиш",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "format_005",
+          "label": "Обложка музыкального альбома",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "format_006",
+          "label": "Обложка цифрового сингла",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "format_007",
+          "label": "Разворот журнала",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "format_008",
+          "label": "Обложка печатного журнала",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "format_009",
+          "label": "Многостраничный каталог",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "format_010",
+          "label": "Упаковка продукта",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "format_011",
+          "label": "Этикетка и система этикеток",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "format_012",
+          "label": "Главная страница сайта",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "format_013",
+          "label": "Лендинг события",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "format_014",
+          "label": "Мобильное приложение",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "format_015",
+          "label": "Интерфейс личного кабинета",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "format_016",
+          "label": "Серия публикаций для социальных сетей",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "format_017",
+          "label": "Наружный рекламный щит",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "format_018",
+          "label": "Городская навигация",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "format_019",
+          "label": "Билет на мероприятие",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "format_020",
+          "label": "Пригласительное",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "format_021",
+          "label": "Презентация бренда",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "format_022",
+          "label": "Гайдлайн визуальной системы",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "format_023",
+          "label": "Рекламный баннер",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "format_024",
+          "label": "Промостраница продукта",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "format_025",
+          "label": "Карточка товара для маркетплейса",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "format_026",
+          "label": "Дизайн витрины",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "format_027",
+          "label": "Оформление пространства события",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "format_028",
+          "label": "Серия пиктограмм",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "format_029",
+          "label": "Типографический плакат",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "format_030",
+          "label": "Почтовая рассылка",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "format_031",
+          "label": "Дизайн мерча",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "format_032",
+          "label": "Фирменная документация",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "format_033",
+          "label": "Обложка книги",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "format_034",
+          "label": "Серия книжных обложек",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "format_035",
+          "label": "Постерная серия из трёх работ",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "format_036",
+          "label": "Дизайн упаковочной линейки",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "format_037",
+          "label": "Экран регистрации в сервисе",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "format_038",
+          "label": "Дизайн страницы мероприятия",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "format_039",
+          "label": "Инфографика",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "format_040",
+          "label": "Годовой отчёт организации",
+          "enabled": true,
+          "custom": false
+        }
+      ]
+    },
+    {
+      "id": "constraints",
+      "name": "Ограничения и условия",
+      "enabled": true,
+      "allow_custom_values": true,
+      "values": [
+        {
+          "id": "constraints_001",
+          "label": "Использовать не более двух цветов",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "constraints_002",
+          "label": "Вся композиция строится на типографике",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "constraints_003",
+          "label": "Запрещено использовать фотографии",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "constraints_004",
+          "label": "Использовать только один шрифт",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "constraints_005",
+          "label": "Композиция должна строиться на одной геометрической форме",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "constraints_006",
+          "label": "Обязательна модульная сетка",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "constraints_007",
+          "label": "Использовать только строчные буквы",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "constraints_008",
+          "label": "Использовать только прописные буквы",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "constraints_009",
+          "label": "Нельзя использовать градиенты",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "constraints_010",
+          "label": "Нельзя использовать декоративные эффекты",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "constraints_011",
+          "label": "В основе должна быть одна визуальная метафора",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "constraints_012",
+          "label": "Дизайн должен работать в чёрно-белом виде",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "constraints_013",
+          "label": "Обязательна версия для узкого вертикального формата",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "constraints_014",
+          "label": "Композиция должна сохранять читаемость в миниатюре",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "constraints_015",
+          "label": "Использовать не более трёх графических элементов",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "constraints_016",
+          "label": "Название должно быть главным визуальным элементом",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "constraints_017",
+          "label": "Не использовать готовые иконки",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "constraints_018",
+          "label": "Система должна работать на светлом и тёмном фоне",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "constraints_019",
+          "label": "Предусмотреть горизонтальную и вертикальную версии",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "constraints_020",
+          "label": "Все элементы должны выстраиваться по одной оси",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "constraints_021",
+          "label": "Использовать крупный масштаб типографики",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "constraints_022",
+          "label": "Сделать композицию асимметричной",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "constraints_023",
+          "label": "Сохранить строгую визуальную иерархию",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "constraints_024",
+          "label": "Предусмотреть адаптацию для мобильного экрана",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "constraints_025",
+          "label": "Дизайн должен быть понятен без поясняющего текста",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "constraints_026",
+          "label": "Использовать только плоские заливки",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "constraints_027",
+          "label": "Избегать очевидных отраслевых клише",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "constraints_028",
+          "label": "Сделать систему узнаваемой без логотипа",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "constraints_029",
+          "label": "Использовать повторение одного элемента",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "constraints_030",
+          "label": "Построить композицию на контрасте масштаба",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "constraints_031",
+          "label": "Сохранить читаемость при печати в небольшом размере",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "constraints_032",
+          "label": "Разработать минимум три композиционных варианта",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "constraints_033",
+          "label": "Использовать фиксированное количество из пяти элементов",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "constraints_034",
+          "label": "Система должна масштабироваться на десять носителей",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "constraints_035",
+          "label": "Предусмотреть доступность и достаточный контраст",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "constraints_036",
+          "label": "Создать визуальную систему без иллюстраций",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "constraints_037",
+          "label": "Сделать дизайн пригодным для локализации",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "constraints_038",
+          "label": "Использовать только одну гарнитуру в разных начертаниях",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "constraints_039",
+          "label": "Не использовать центрированную композицию",
+          "enabled": true,
+          "custom": false
+        },
+        {
+          "id": "constraints_040",
+          "label": "Сохранить визуальную целостность серии",
+          "enabled": true,
+          "custom": false
+        }
+      ]
+    }
+  ],
+  "implementation_notes": [
+    "В Random выбирать случайно 2 или 3 разные включённые категории, затем по одному включённому значению из каждой.",
+    "В Constructor использовать только выбранные пользователем категории и значения.",
+    "Направление дизайна может задаваться отдельно и не считается одной из вводных.",
+    "Не считать комбинацию автоматически ошибочной только из-за контраста параметров: искать продуктивную интерпретацию.",
+    "Если выбранные вводные действительно конфликтуют, объяснить конфликт и предложить способ объединить их в одну задачу, не заменяя вводные.",
+    "Для повторной генерации одного параметра сохранять остальные параметры без изменений.",
+    "Для альтернативной интерпретации сохранять все вводные и менять только концептуальный подход.",
+    "Для функции «Усложнить» добавлять одно новое ограничение, не удаляя исходные параметры.",
+    "Избранное и пользовательские значения сохранять локально между сессиями."
+  ]
+}
